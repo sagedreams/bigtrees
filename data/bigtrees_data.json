@@ -1,0 +1,888 @@
+{
+    "park": {
+      "name": "Calaveras Big Trees State Park",
+      "grove": "North Grove of Giant Sequoias",
+      "welcome_note": "Gentle, well-marked loop among giant sequoias with numbered interpretive stops.",
+      "contact": {
+        "ranger_station_phone": "(209) 795-2334",
+        "tty_relay": "711"
+      },
+      "accessibility_notes": [
+        "Visitors with disabilities should contact the Ranger Station prior to arrival for assistance.",
+        "Some boardwalks, benches, and nearby facilities are wheelchair accessible; trail itself is not fully described as ADA-accessible."
+      ]
+    },
+    "trails": [
+      {
+        "name": "North Grove Trail",
+        "type": "loop",
+        "distance_miles": 1.5,
+        "estimated_time_hours": [
+          1,
+          2
+        ],
+        "difficulty": "easy",
+        "description": "Gentle, well-marked loop through the North Grove of giant sequoias with 26 numbered interpretive stops.",
+        "notable_features": [
+          "Giant sequoias including Empire State Tree, Granite State Tree, Lincoln Tree, Three Graces, Fricot trees",
+          "Historic Discovery Tree stump and fallen trunk with former dance floor and bowling alley",
+          "Views of very old trees with rounded crowns and massive branches",
+          "Fire ecology, regeneration area from 1908 fire with young sequoias",
+          "Historic bark-stripped trees such as Mother of the Forest",
+          "Fallen giants such as Hercules and Father of the Forest",
+          "Creek crossing (Big Tree Creek) with native trout"
+        ],
+        "wayfinding": {
+          "trail_markers": "Numbered stops 1–26 correspond to printed guide entries.",
+          "start_area": "Near Big Stump and Visitor Center / North Grove Campground area.",
+          "connections": [
+            "Connects to Grove Overlook Trail near early junction (before Stop 3).",
+            "Near trailhead access to River Canyon Trail."
+          ]
+        },
+        "visitor_guidelines": [
+          "Stay on established trail and boardwalks to protect shallow sequoia roots.",
+          "Do not climb on trees; bark is easily damaged.",
+          "Leave natural objects (cones, twigs, etc.) in place.",
+          "Pack out all litter to protect wildlife and preserve the grove."
+        ]
+      },
+      {
+        "name": "Grove Overlook Trail",
+        "type": "connector/alternate loop",
+        "distance_miles": null,
+        "estimated_time_hours": null,
+        "difficulty": "moderate",
+        "description": "Slightly longer alternate route to the North Grove loop that climbs partway up the ridge to view the upper canopy of the sequoias. Rejoins North Grove Trail just past Stop 13.",
+        "notable_features": [
+          "Views into upper levels of giant sequoias",
+          "Quieter side route away from main loop"
+        ],
+        "wayfinding": {
+          "trail_markers": "No interpretive markers on this route.",
+          "start_area": "Begins at an early junction on North Grove Trail (not far from Stops 1–2).",
+          "rejoins": "Rejoins North Grove Trail just past Stop 13 (Father of the Forest)."
+        }
+      },
+      {
+        "name": "River Canyon Trail",
+        "type": "out-and-back",
+        "distance_miles": 8.0,
+        "estimated_time_hours": null,
+        "difficulty": "strenuous",
+        "description": "Steep trail descending from the North Grove area to the Stanislaus River and climbing back out of the canyon.",
+        "elevation_change_feet": 1000,
+        "notable_features": [
+          "Extensive elevation change (> 1,000 feet)",
+          "River corridor at Stanislaus River",
+          "Passes through mixed-conifer forest"
+        ],
+        "wayfinding": {
+          "start_area": "Trailhead shares early junction area with Grove Overlook Trail off North Grove Trail.",
+          "notes": [
+            "Very strenuous hike with significant downhill and uphill sections.",
+            "Hikers should be adequately prepared with fitness, water, and supplies."
+          ]
+        },
+        "safety_notes": [
+          "Strenuous elevation gain and loss.",
+          "Remote river destination; plan for return climb."
+        ]
+      },
+      {
+        "name": "Three Senses Trail",
+        "type": "short interpretive loop",
+        "distance_miles": null,
+        "estimated_time_hours": null,
+        "difficulty": "easy",
+        "description": "Short interpretive trail in the North Grove area (details not provided in this guide; typically emphasizes non-visual senses).",
+        "notable_features": [],
+        "wayfinding": {
+          "start_area": "Within the North Grove Area near main facilities (exact start not described in text)."
+        }
+      },
+      {
+        "name": "River Trail",
+        "type": "connector/segment name",
+        "distance_miles": null,
+        "estimated_time_hours": null,
+        "difficulty": null,
+        "description": "Shown in the map legend as a trail along or toward the river; may overlap with or connect to the River Canyon Trail.",
+        "notable_features": [],
+        "wayfinding": {
+          "notes": [
+            "Label appears in map legend; detailed description not included in text.",
+            "Likely associated with access toward the Stanislaus River."
+          ]
+        }
+      },
+      {
+        "name": "Campfire Area Trail",
+        "type": "short connector",
+        "distance_miles": null,
+        "estimated_time_hours": null,
+        "difficulty": "easy",
+        "description": "Short connector trail linking campfire area(s) and nearby facilities in the North Grove Area.",
+        "notable_features": [],
+        "wayfinding": {
+          "start_area": "Near North Grove Campground and campfire area shown on map.",
+          "notes": [
+            "Primarily a facility connector rather than a forest loop."
+          ]
+        }
+      }
+    ],
+    "interpretive_stops": [
+      {
+        "stop_number": 1,
+        "title": "Big Stump & Sentinels",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Discovery Tree stump and fallen log",
+          "Historic bark removal, dance floor, bowling alley and bar built on trunk",
+          "Auger marks used to fell the tree",
+          "Sentinels giant sequoias; one fell in 1919 due to burn scar and erosion"
+        ],
+        "historical_notes": {
+          "discovery": "Augustus T. Dowd publicized the grove in 1852 after encountering this tree while hunting a grizzly.",
+          "felling_year": 1853,
+          "dimensions": {
+            "diameter_ft_at_base": 25,
+            "height_ft": 280,
+            "age_years_at_felling": 1244
+          },
+          "use": [
+            "Bark shipped and reassembled as a traveling exhibit (later burned).",
+            "Stump planed as a dance floor.",
+            "Two-lane bowling alley and bar built on the fallen trunk."
+          ],
+          "commentary": [
+            "John Muir criticized the destruction: \"The vandals then danced upon the stump!\""
+          ]
+        },
+        "ecology_notes": {
+          "growth": "Large annual rings toward end of life suggest rapid growth; could have rivaled largest sequoias if left standing."
+        }
+      },
+      {
+        "stop_number": 2,
+        "title": "Giant Sequoias & Trail Junction",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Overview of giant sequoia natural history",
+          "Junction with Grove Overlook Trail and River Canyon Trail"
+        ],
+        "ecology_notes": {
+          "species": "Giant sequoia (Sequoiadendron giganteum), also called sierra redwood.",
+          "fossil_record_million_years": 180,
+          "max_age_years": 3000,
+          "current_distribution": "About 75 natural groves on western slope of Sierra Nevada.",
+          "status": "Once widespread, now restricted to limited range."
+        },
+        "wayfinding": {
+          "junctions": [
+            "Grove Overlook Trail: slightly longer route, reconnects near Stop 13 with higher-canopy views.",
+            "River Canyon Trail: 8-mile strenuous out-and-back to Stanislaus River with >1,000 ft elevation change."
+          ]
+        }
+      },
+      {
+        "stop_number": 3,
+        "title": "Fallen Sequoia Branch Section",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Large fallen sequoia branch section",
+          "Illustrates immense size of branches"
+        ],
+        "ecology_notes": {
+          "branch_size": "Sequoia branches may appear modest from the ground but can exceed 6 feet in diameter."
+        }
+      },
+      {
+        "stop_number": 4,
+        "title": "Wind-fallen Giant & Root System",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Large sequoia that fell in September 1965",
+          "Demonstration of shallow, wide root system",
+          "Estimated tree mass and comparison"
+        ],
+        "historical_notes": {
+          "event": "Central tree in group fell during a windy night in 1965; impact felt like an earthquake.",
+          "estimated_weight_tons": 2600,
+          "comparisons": [
+            "Weight comparable to a small ocean-going freighter.",
+            "Roughly equivalent to 18 blue whales."
+          ]
+        },
+        "ecology_notes": {
+          "root_system": "Shallow, spreading root network extending 6–8 feet deep and up to an acre in area; no taproot.",
+          "seedling_strategy": "Young sequoias invest early energy into roots before above-ground growth.",
+          "mortality": "Toppling is one of the few direct causes of death for giant sequoias; burn scars, erosion, or fungus can weaken support."
+        }
+      },
+      {
+        "stop_number": 5,
+        "title": "Empire State Tree",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Largest giant sequoia currently in the North Grove by mass",
+          "Massive trunk measurements"
+        ],
+        "measurements": {
+          "base_diameter_ft": 30,
+          "diameter_ft_at_4_5_ft_height": 20,
+          "diameter_ft_at_48_ft_height": 16
+        },
+        "ecology_notes": {
+          "note": "Though some trees may be taller, this tree likely has the greatest volume in the grove."
+        }
+      },
+      {
+        "stop_number": 6,
+        "title": "Spiral Growth Tree",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Sequoia trunk showing visible spiral twist",
+          "Discussion of spiral growth benefits"
+        ],
+        "ecology_notes": {
+          "spiral_growth": "Common in many trees; increases trunk flexibility and resistance to wind and snow load.",
+          "natural_patterns": "Spiral patterns also seen in shells, horns, and galaxies."
+        }
+      },
+      {
+        "stop_number": 7,
+        "title": "Granite State Tree",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Massive sequoia base illustrating internal life processes",
+          "Focus on water, nutrient transport, and photosynthesis"
+        ],
+        "ecology_notes": {
+          "processes": [
+            "Feeder roots up to ~150 feet from the trunk collect water and nutrients.",
+            "Sapwood transports water and minerals upward.",
+            "Foliage converts sunlight to sugars via photosynthesis.",
+            "Inner bark (phloem) carries sugars throughout the tree."
+          ]
+        }
+      },
+      {
+        "stop_number": 8,
+        "title": "Siamese Twins",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Two sequoias fused in lower trunk for first ~50 feet",
+          "Large fire scars between trunks",
+          "Evidence of historic marble name plaques and bark collection"
+        ],
+        "historical_notes": {
+          "name_plaques": "Marble name plaques were attached to many trees starting in early 1860s; a horizontal cut here likely marks one location.",
+          "souvenirs": "Bark and wood were taken for pincushions, candle holders, carved animals, and, in some groves, house insulation."
+        }
+      },
+      {
+        "stop_number": 9,
+        "title": "Pacific Yew Zone",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Co-occurrence of Pacific yew and giant sequoia (rare association)",
+          "Dioecious plant biology",
+          "Southern/Northern range intersection"
+        ],
+        "ecology_notes": {
+          "species": "Pacific yew (Taxus brevifolia) with dark green needles.",
+          "range_relation": "North Grove is only known place where yew grows naturally with giant sequoia; near southern limit of yew and northern limit of sequoia.",
+          "reproduction": "Dioecious species with separate male and female plants; females bear salmon-colored berry-like structures in fall.",
+          "contrast": "Most conifers here are monoecious with both sexes on same plant."
+        }
+      },
+      {
+        "stop_number": 10,
+        "title": "Old Bachelor & Big Tree Creek",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Old Bachelor sequoia with massive, gnarled branches and dead top",
+          "Concentrated woodpecker holes in thin-barked section",
+          "Crossing of Big Tree Creek"
+        ],
+        "ecology_notes": {
+          "aging": "Very old sequoias often lose their top and develop rounded crowns as it becomes harder to support tall growth.",
+          "wildlife": "Woodpeckers favor thinner bark areas for drilling.",
+          "water": "Giant sequoia groves occur near reliable water; Big Tree Creek supports native trout despite its small size."
+        }
+      },
+      {
+        "stop_number": 11,
+        "title": "Mother and Son Trees & Vertical Habitat",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Display: The Small World of a Big Tree",
+          "Mother and Son sequoias of different size but similar age",
+          "Reclining bench to observe canopy life"
+        ],
+        "ecology_notes": {
+          "vertical_ecosystem": "Displays describe variety of organisms living in the vertical structure of sequoias.",
+          "growth_difference": "Mother has been more successful; Son has lost much of its top to wind or lightning."
+        }
+      },
+      {
+        "stop_number": 12,
+        "title": "Hercules Fallen Giant",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Large, long-fallen sequoia named Hercules",
+          "Historical claim by early visitor John M. Wooster"
+        ],
+        "historical_notes": {
+          "early_explorer": "John M. Wooster visited grove in 1850 (two years before Dowd) but did not publicize his discovery.",
+          "tree_fall": "Hercules was blown down in a violent windstorm in December 1861.",
+          "perspective": "Tree has been lying for over a century, highlighting slow decay and great age of fallen logs."
+        }
+      },
+      {
+        "stop_number": 13,
+        "title": "Father of the Forest & Snow Plant",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Hollow fallen sequoia called Father of the Forest",
+          "Slow decay and nutrient recycling",
+          "Seed bed for mosses, shrubs, dogwoods",
+          "Spring appearance of bright red snow plant"
+        ],
+        "ecology_notes": {
+          "decomposition": "Sequoia heartwood is tannin-rich and decays very slowly, releasing nutrients over long periods.",
+          "function": "Acts as a \"time-release\" nutrient source and planter box supporting new plants.",
+          "snow_plant": {
+            "description": "Bright red, asparagus-like stalk that emerges as snow melts.",
+            "chlorophyll": "Lacks chlorophyll and does not photosynthesize.",
+            "nutrition": "Forms associations with fungi to obtain sugars from roots of certain pines.",
+            "protection": "Rare and protected; should not be picked."
+          }
+        },
+        "historical_notes": {
+          "photography": "Historic photos show brass bands, cavalry, and visitors posing atop the trunk and in branch holes."
+        }
+      },
+      {
+        "stop_number": 14,
+        "title": "Burls, Fire Scars, and Food Plants",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Large burls caused by disease or injury",
+          "Fire-affected group of sequoias",
+          "Mountain dogwood and hazelnut understory"
+        ],
+        "ecology_notes": {
+          "burls": "Abnormal growths formed in response to injury or disease.",
+          "fire": "Fuel accumulation between nearby trunks can cause large burn scars when ignited.",
+          "plants": {
+            "hazelnut": "Shrub with soft, fuzzy, toothed leaves; produces tadpole-shaped nuts in fall.",
+            "mountain_dogwood": "Cornus nuttallii; showy white bracts in spring, red-orange berries in late summer, vivid fall foliage."
+          },
+          "wildlife": "Dogwood and hazelnut provide important food for squirrels and chipmunks."
+        }
+      },
+      {
+        "stop_number": 15,
+        "title": "Mother of the Forest (Bark-Stripped Snag)",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Large blackened snag of the Mother of the Forest",
+          "Extensive bark removal in 1854",
+          "Mortality from girdling and subsequent fire damage"
+        ],
+        "historical_notes": {
+          "bark_removal_year": 1854,
+          "method": "Outer bark removed in sections for shipment and exhibition.",
+          "exhibitions": "Reassembled bark exhibited in eastern U.S. and London.",
+          "impact": "Tree was effectively killed when inner bark was removed, stopping sugar transport and removing fire protection.",
+          "fire_damage": "Wood heavily charred in 1908 fire.",
+          "visible_marks": "Horizontal saw marks from bark removal can still be seen.",
+          "interpretive_display": "Additional display about this tree is located after Stop 17."
+        }
+      },
+      {
+        "stop_number": 16,
+        "title": "1908 Burn Area & Young Sequoias",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Area burned in 1908 fire",
+          "Dense stand of young giant sequoias",
+          "Natural regeneration plus Civilian Conservation Corps plantings"
+        ],
+        "ecology_notes": {
+          "fire_role": "1908 fire cleared ground and created ideal conditions for sequoia seedlings.",
+          "planting": "Some young sequoias were planted in the 1930s by Civilian Conservation Corps; others regenerated naturally.",
+          "growth": "Young trees show varying success; some near 100 feet tall with 2+ foot diameters, others still small and scraggly.",
+          "reproduction": "Trees have reached age at which they can produce cones with viable seeds."
+        }
+      },
+      {
+        "stop_number": 17,
+        "title": "Carson-Emigrant Trail, Snowshoe Thompson & Mother of the Forest Display",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Old road segment of Carson-Emigrant Trail / Camel Trail",
+          "Route used by Snowshoe Thompson carrying mail",
+          "1861 camel passage",
+          "Display about Mother of the Forest"
+        ],
+        "historical_notes": {
+          "carson_emigrant": "Historic emigrant route over Sierra Nevada; this is a side route.",
+          "snowshoe_thompson": {
+            "role": "Mail carrier on skis between Murphys and Carson City.",
+            "years_active": "Winter seasons 1856–1876 (~20 years).",
+            "distance_miles_one_way": 90,
+            "load_lbs": 60
+          },
+          "camels": "Group of nine Bactrian camels imported from Mongolia passed here in 1861 en route to Walker, Nevada.",
+          "mother_of_the_forest_interpretive": {
+            "theme": "Symbol of greed and thoughtlessness.",
+            "process": "Bark stripped in eight-foot sections over ~90 days; reassembled for paying crowds.",
+            "reaction": "Event sparked outrage and increased awareness of need to protect big trees.",
+            "quote": "John Muir: \"Skinning this tree alive is as sensible a scheme as skinning our great men would be to prove their greatness.\""
+          }
+        }
+      },
+      {
+        "stop_number": 18,
+        "title": "Heart of the Grove & Old Crowns",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "View into ancient core of the grove",
+          "Rounded crowns and large branches of old sequoias"
+        ],
+        "ecology_notes": {
+          "tree_ages_years_range": [
+            800,
+            3000
+          ],
+          "interpretive_panel": "Relics of the Past display explains longevity and ancient character of the grove."
+        }
+      },
+      {
+        "stop_number": 19,
+        "title": "Lincoln Tree & Cones/Seeds",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Symmetrical sequoia named after Abraham Lincoln in 1865",
+          "Female cones, male cones, seeds, and seedling life cycle"
+        ],
+        "historical_notes": {
+          "naming": "Tree named for Abraham Lincoln shortly after his death in 1865.",
+          "practice": "Naming big trees after famous individuals was common in earlier times."
+        },
+        "ecology_notes": {
+          "cones": {
+            "female_cones": "Egg-shaped, present on ground and in canopy; take about two years to mature.",
+            "male_cones": "Small cones high in treetop producing pollen in spring.",
+            "pollination": "Wind-borne pollen must reach female ovules for seed development."
+          },
+          "seeds": {
+            "seed_description": "Flat, flake-of-oatmeal-sized seeds.",
+            "seeds_per_ounce": 6000,
+            "seeds_per_cone_average": 200
+          },
+          "cone_persistence": "Cones may remain on tree for over 20 years until opened by fire, wind, snow, squirrels, or insects.",
+          "production": {
+            "cones_per_large_tree": 40000,
+            "cones_opening_per_year": 1500
+          },
+          "regeneration": "Potential for huge numbers of seedlings exists but depends on favorable conditions."
+        }
+      },
+      {
+        "stop_number": 20,
+        "title": "Sierra Mixed-Conifer Community",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Explanation that sequoias occur within mixed-conifer forests, not pure stands",
+          "Illustrations and list of common associated conifers"
+        ],
+        "ecology_notes": {
+          "community": "Sierra mixed-conifer forest between ~2,000 and 7,000 feet on western Sierra Nevada slopes.",
+          "factors": [
+            "Plant and animal distribution shaped by altitude, rainfall, temperature, slope, aspect, and soil."
+          ],
+          "common_trees": [
+            "Sugar pine (Pinus lambertiana)",
+            "Giant sequoia (Sequoiadendron giganteum)",
+            "White fir (Abies concolor)",
+            "Incense-cedar (Calocedrus decurrens)",
+            "Ponderosa pine (Pinus ponderosa)"
+          ],
+          "logging": "Much of this community has been logged outside parks, making large conifers rare beyond protected areas."
+        }
+      },
+      {
+        "stop_number": 21,
+        "title": "Pioneer Cabin Tree (Fallen Tunnel Tree)",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Formerly tunnel-cut sequoia known as Pioneer Cabin Tree",
+          "History of carving tunnel in response to Yosemite’s Wawona Tunnel Tree",
+          "Tree fall in 2017"
+        ],
+        "historical_notes": {
+          "tunnel_creation": "Tunnel carved in late 1800s after Wawona Tunnel Tree to attract more visitors.",
+          "selection_reason": "Chosen for unusually wide base and large fire scar.",
+          "fall_event": {
+            "date": "2017-01-08",
+            "cause": "Heavy rain liquefied soil at base, roots pulled up, tree fell and shattered."
+          },
+          "ecology_followup": "Fallen tree will decay and return nutrients to soil, completing its life cycle and supporting new growth."
+        }
+      },
+      {
+        "stop_number": 22,
+        "title": "Fire Scar & Prescribed Fire",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Large healing fire scar on sequoia",
+          "Explanation of sequoia fire adaptations",
+          "Description of prescribed burning program"
+        ],
+        "ecology_notes": {
+          "bark": "Thick, tannin-rich, and low in pitch; burns with difficulty but can char under intense heat.",
+          "healing": "New bark growth slowly covers blackened fire-scarred wood.",
+          "fire_adaptation": [
+            "Heat helps cones open and release seeds.",
+            "Fire clears duff and brush, exposing mineral soil and increasing sunlight.",
+            "Branches grow high above ground, and flared bases can shed burning logs."
+          ],
+          "fire_frequency": "A 2,000-year-old tree may experience over 100 fires.",
+          "fire_suppression_effects": "Historic suppression increased fuel loads and led to more severe modern fires."
+        },
+        "management_notes": {
+          "prescribed_burning": "Park conducts carefully planned, controlled burns to reduce fuel, mimic pre-settlement fire regimes, and promote sequoia regeneration."
+        }
+      },
+      {
+        "stop_number": 23,
+        "title": "Three Graces & Redwood Comparison",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Cluster of sequoias called the Three Graces (Aglaia, Euphrosyne, Thalia)",
+          "Likely simultaneous establishment after disturbance",
+          "Comparison between giant sequoias and coast redwoods"
+        ],
+        "ecology_notes": {
+          "establishment": "Group probably started after a fire or uprooted tree created bare, sunlit mineral soil.",
+          "redwood_types": [
+            "Giant sequoia: world’s largest trees by volume; reproduce only by seed.",
+            "Coast redwood: world’s tallest trees; reproduce by seed and also by sprouting from roots, burls, and stumps."
+          ]
+        }
+      },
+      {
+        "stop_number": 24,
+        "title": "Large Twin Giants",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Two very large giant sequoias with diameters over 17 feet at breast height",
+          "Comparison to even larger trees farther south in range"
+        ],
+        "measurements": {
+          "diameter_ft_at_4_5_ft_height_each": ">17"
+        },
+        "ecology_notes": {
+          "range_comparison": "Largest sequoias occur in southern groves (Sequoia and Kings Canyon National Parks) with heights up to ~310 feet and diameters up to ~30 feet.",
+          "visitor_prompt": "Visitors are encouraged to compare these dimensions to familiar spaces (rooms, classrooms, football field length)."
+        }
+      },
+      {
+        "stop_number": 25,
+        "title": "Fricot Group & Preservation History",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Group of sequoias named for Désiré Fricot",
+          "Story of grove protection and park establishment"
+        ],
+        "historical_notes": {
+          "preservation_leader": "Désiré Fricot helped lead efforts to secure lasting protection for giant sequoias.",
+          "ownership_timeline": [
+            "Grove discovered in 1852.",
+            "Changed private owners multiple times.",
+            "Purchased by lumberman Robert P. Whiteside in 1900; he pledged not to log the grove.",
+            "Public pressure continued for formal protection."
+          ],
+          "park_creation_year": 1931,
+          "legacy": "Current visitors are among the future generations for whom these giants were preserved."
+        }
+      },
+      {
+        "stop_number": 26,
+        "title": "Bark Platform & Bark Ecology",
+        "primary_trail": "North Grove Trail",
+        "key_features": [
+          "Viewing platform near several ancient sequoias",
+          "Close-up observation of thick, fibrous bark",
+          "Role of tannin and bark in longevity and defense",
+          "Bark use by wildlife"
+        ],
+        "visitor_guidelines": [
+          "Platform allows close view; do not climb onto trees.",
+          "Gently touch bark from platform area only where permitted."
+        ],
+        "ecology_notes": {
+          "bark_properties": [
+            "Often up to two feet thick.",
+            "Low in flammable pitch.",
+            "High in tannin, providing protection from fire and disease."
+          ],
+          "wildlife_uses": [
+            "Strips used as nesting material by chickarees and birds.",
+            "Carpenter ants tunnel in bark for brood chambers.",
+            "Red-breasted sapsuckers drill near thin bark at tops to feed on insects in sap.",
+            "Some animals roll in bark dust, likely to repel parasites like lice and fleas."
+          ]
+        }
+      }
+    ],
+    "map_legend": {
+      "trails": [
+        {
+          "name": "North Grove Trail",
+          "symbol_type": "trail",
+          "description": "Main 1.5-mile interpretive loop through the North Grove with numbered stops 1–26.",
+          "notes": [
+            "Highlighted as the primary loop in the legend.",
+            "Connects to Grove Overlook Trail and River Canyon Trail."
+          ]
+        },
+        {
+          "name": "Three Senses Trail",
+          "symbol_type": "trail",
+          "description": "Short interpretive trail in North Grove; likely designed to emphasize non-visual senses (not detailed in text).",
+          "notes": [
+            "Listed in map legend.",
+            "Located in main North Grove Area near visitor facilities."
+          ]
+        },
+        {
+          "name": "Grove Overlook Trail",
+          "symbol_type": "trail",
+          "description": "Alternate route that climbs higher above the North Grove, providing views into the upper canopy before rejoining the main loop near Stop 13.",
+          "notes": [
+            "Shown as a separate trail in legend.",
+            "Described as slightly longer and with no interpretive markers."
+          ]
+        },
+        {
+          "name": "River Trail",
+          "symbol_type": "trail",
+          "description": "Trail indicated in the legend that runs toward/along the river corridor.",
+          "notes": [
+            "Appears in graphic legend line with other trails.",
+            "Likely related to river access but not described in prose."
+          ]
+        },
+        {
+          "name": "River Canyon Trail",
+          "symbol_type": "trail",
+          "description": "Strenuous 8-mile round-trip trail dropping over 1,000 feet from North Grove area to the Stanislaus River and back.",
+          "notes": [
+            "Called out separately under legend text.",
+            "Shares early junction area off the North Grove Trail."
+          ]
+        }
+      ],
+      "facilities_symbols": [
+        {
+          "name": "Visitor Center",
+          "symbol_type": "facility",
+          "description": "Visitor Center in North Grove Area providing information, publications, and exhibits.",
+          "map_label_text": "Visitor Center"
+        },
+        {
+          "name": "Restrooms",
+          "symbol_type": "facility",
+          "description": "Restroom buildings in the North Grove Area and near campground.",
+          "map_label_text": "Restroom"
+        },
+        {
+          "name": "Ranger Station",
+          "symbol_type": "facility",
+          "description": "Station where rangers can be contacted for assistance or information.",
+          "map_label_text": "Ranger Station"
+        },
+        {
+          "name": "Jack Knight Hall",
+          "symbol_type": "facility",
+          "description": "Building in the North Grove Area (often used for events and programs; specific use not described in text).",
+          "map_label_text": "Jack Knight Hall"
+        },
+        {
+          "name": "Campfire Area",
+          "symbol_type": "facility",
+          "description": "Designated campfire program area in the North Grove Area.",
+          "map_label_text": "Campfire Area"
+        },
+        {
+          "name": "North Grove Campground",
+          "symbol_type": "facility",
+          "description": "North Grove Campground with numbered campsites near the trailhead area.",
+          "map_label_text": "NORTH GROVE CAMPGROUND"
+        }
+      ],
+      "amenity_symbols": [
+        {
+          "name": "Drinking Fountains",
+          "symbol_type": "amenity",
+          "description": "Potable water fountains shown on the map.",
+          "map_label_text": "Drinking Fountains"
+        },
+        {
+          "name": "Trail Markers",
+          "symbol_type": "amenity",
+          "description": "Numbered posts along the North Grove Trail corresponding to this guide.",
+          "map_label_text": "Trail Markers"
+        },
+        {
+          "name": "Benches Along Trail",
+          "symbol_type": "amenity",
+          "description": "Benches located at intervals along the trail for resting and viewing.",
+          "map_label_text": "Benches Along Trail"
+        }
+      ],
+      "accessibility_symbols": [
+        {
+          "name": "Handicap Parking / Wheelchair Accessible",
+          "symbol_type": "accessibility",
+          "description": "Designates accessible parking and wheelchair-accessible facilities or segments indicated on the map.",
+          "map_label_text": "Handicap Parking / Wheelchair Accessible"
+        }
+      ],
+      "natural_features_symbols": [
+        {
+          "name": "Big Tree Creek",
+          "symbol_type": "water_feature",
+          "description": "Creek flowing through North Grove; crossed near Stop 10.",
+          "map_label_text": "Big Tree Creek"
+        },
+        {
+          "name": "Big Stump (Discovery Tree)",
+          "symbol_type": "landmark",
+          "description": "Stump and fallen trunk of the Discovery Tree at trailhead area.",
+          "map_label_text": "Big Stump"
+        }
+      ]
+    },
+    "facilities": [
+      {
+        "name": "Visitor Center",
+        "type": "visitor_center",
+        "area": "North Grove Area",
+        "services": [
+          "Park information",
+          "Educational and interpretive displays",
+          "Publications and books for sale (including referenced sequoia books)"
+        ],
+        "notes": [
+          "Recommended stop for more information on giant sequoias and the park.",
+          "Some of the books used to write the guide can be purchased here."
+        ]
+      },
+      {
+        "name": "Ranger Station",
+        "type": "ranger_station",
+        "area": "North Grove Area",
+        "contact": {
+          "phone": "(209) 795-2334",
+          "tty_relay": "711"
+        },
+        "accessibility_notes": [
+          "Visitors with disabilities who need assistance are encouraged to contact the Ranger Station before arrival.",
+          "Publication available in alternate formats via Ranger Station."
+        ]
+      },
+      {
+        "name": "Jack Knight Hall",
+        "type": "hall",
+        "area": "North Grove Area",
+        "description": "Hall shown on the map adjacent to main facilities near North Grove Trailhead.",
+        "notes": [
+          "Exact function not detailed in guide text; used in practice for programs and events."
+        ]
+      },
+      {
+        "name": "Restrooms",
+        "type": "restroom",
+        "area": "North Grove Area and Campground",
+        "description": "Restroom buildings near Visitor Center and in North Grove Campground.",
+        "notes": [
+          "Shown with separate legend symbol.",
+          "Likely includes at least some accessible restrooms where wheelchair symbol appears."
+        ]
+      },
+      {
+        "name": "Campfire Area",
+        "type": "interpretive_facility",
+        "area": "North Grove Area",
+        "description": "Campfire program area marked on the map in/near North Grove Campground.",
+        "notes": [
+          "Appears twice as 'Campfire Area' in map labels."
+        ]
+      },
+      {
+        "name": "North Grove Campground",
+        "type": "campground",
+        "area": "North Grove Area",
+        "description": "Campground adjacent to North Grove Trail with numbered campsites.",
+        "campsite_numbering": {
+          "example_numbers_on_map": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "note": "Numbers continue beyond 10 as indicated on the map (i.e., 11–26)."
+        }
+      }
+    ],
+    "guide_metadata": {
+      "title": "A Guide to the Calaveras North Grove Trail",
+      "park": "Calaveras Big Trees State Park",
+      "grove": "North Grove of Giant Sequoias",
+      "publisher": "Calaveras Big Trees Association (CBTA)",
+      "publication_date": "May 1989",
+      "revision_date": "2008",
+      "authors": [
+        {
+          "role": "writer",
+          "name": "Wendy Harrison"
+        },
+        {
+          "role": "illustrator",
+          "name": "Peg Edwards"
+        }
+      ],
+      "association": {
+        "name": "Calaveras Big Trees Association",
+        "type": "non-profit",
+        "mission_summary": "Supports educational and interpretive programs at Calaveras Big Trees State Park.",
+        "notes": [
+          "Relies on annual memberships and donations.",
+          "Identified as a 501(c)(3) non-profit; donations generally tax deductible as allowed by law."
+        ]
+      },
+      "accessibility": {
+        "alternate_formats_available": true,
+        "contact_for_alternate_formats": {
+          "ranger_station_phone": "(209) 795-2334",
+          "tty_relay": "711"
+        },
+        "general_statement": "California State Parks supports equal access and asks visitors with disabilities who need assistance to contact the Ranger Station before arrival."
+      },
+      "source_note": "All trail information and descriptions derived from the North Grove printed guide as revised in 2008."
+    }
+  }
+  

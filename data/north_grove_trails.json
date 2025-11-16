@@ -1,0 +1,247 @@
+{
+  "metadata": {
+    "source": "North Grove Guide.pdf",
+    "extraction_date": "2025-11-15T15:05:51.402482",
+    "version": "1.0",
+    "park": "Calaveras Big Trees State Park",
+    "grove": "North Grove"
+  },
+  "trail": {
+    "id": "north-grove-trail",
+    "name": "North Grove Trail",
+    "location": "Calaveras Big Trees State Park",
+    "description": "A gentle, well-marked loop trail through the North Grove of Giant Sequoias at Calaveras Big Trees State Park.",
+    "distance": {
+      "value": 1.5,
+      "unit": "miles"
+    },
+    "duration": {
+      "value": 120,
+      "unit": "minutes",
+      "range": "1-2 hours"
+    },
+    "difficulty": "easy",
+    "type": "loop",
+    "accessibility": {
+      "wheelchair_accessible": true,
+      "notes": "Wheelchair accessible with handicap parking and benches along trail"
+    },
+    "features": [
+      "giant_sequoias",
+      "historical_significance",
+      "interpretive_markers",
+      "boardwalks",
+      "viewpoints"
+    ],
+    "points_of_interest": [
+      {
+        "id": "marker-01",
+        "marker_number": 1,
+        "name": "Marker 1",
+        "description": "By looking downstream, you can see the cuts made in the log of",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-02",
+        "marker_number": 2,
+        "name": "Marker 2",
+        "description": "Giant sequoias (also known as sierra redwoods) are the largest",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-03",
+        "marker_number": 3,
+        "name": "Marker 3",
+        "description": "This section of wood lying on the ground is big enough to be",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-04",
+        "marker_number": 4,
+        "name": "central",
+        "description": "During a September night in 1965, the central tree in this",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-05",
+        "marker_number": 5,
+        "name": "Marker 5",
+        "description": "In the early spring, you often can see the bright red snow",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-06",
+        "marker_number": 6,
+        "name": "This tree",
+        "description": "This tree twists noticeably to the right. Spiral growth is a",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-07",
+        "marker_number": 7,
+        "name": "huge base of the Granite",
+        "description": "The huge base of the Granite State Tree hardly seems like",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-08",
+        "marker_number": 8,
+        "name": "Marker 8",
+        "description": "The Siamese Twins started life so close together that the first 50",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-09",
+        "marker_number": 9,
+        "name": "small",
+        "description": "The small trees with dark green needles near the trail are Pacific",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-10",
+        "marker_number": 10,
+        "name": "trail and",
+        "description": "Look back down the trail and up to see the Old Bachelor",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-11",
+        "marker_number": 11,
+        "name": "Marker 11",
+        "description": "The display panel at this stop describes the variety of life that",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-12",
+        "marker_number": 12,
+        "name": "one of the",
+        "description": "John M. Wooster was one of the early explorers to visit",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-13",
+        "marker_number": 13,
+        "name": "Father of the",
+        "description": "The Father of the Forest fell to earth long before Euro-",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-14",
+        "marker_number": 14,
+        "name": "large growths on these",
+        "description": "The large growths on these trees are called burls. They",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-15",
+        "marker_number": 15,
+        "name": "Marker 15",
+        "description": "The huge blackened snag in front of you is named the",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-16",
+        "marker_number": 16,
+        "name": "You are now in an area that was burned in the 1908 fire.",
+        "description": "The",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-17",
+        "marker_number": 17,
+        "name": "route of the",
+        "description": "This old road is a side route of the Carson-Emigrant Trail.",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-18",
+        "marker_number": 18,
+        "name": "heart of the",
+        "description": "From here you have a view into the heart of the grove which",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-19",
+        "marker_number": 19,
+        "name": "Marker 19",
+        "description": "Acommon practice of earlier times was to name",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-20",
+        "marker_number": 20,
+        "name": "the tree",
+        "description": "You may have noticed that not all the trees here are",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-21",
+        "marker_number": 21,
+        "name": "Calaveras North",
+        "description": "The Calaveras North Grove was a popular destination",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-22",
+        "marker_number": 22,
+        "name": "Marker 22",
+        "description": "Although the thick bark does not burn easily, this large fire",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-23",
+        "marker_number": 23,
+        "name": "Marker 23",
+        "description": "This group of sequoias, named for the Three Graces of",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-24",
+        "marker_number": 24,
+        "name": "largest in this",
+        "description": "These giant sequoias are two of the largest in this grove,",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-25",
+        "marker_number": 25,
+        "name": "of tree",
+        "description": "This group of trees is named for Desire Fricot, a leader in the",
+        "type": "trail_marker"
+      },
+      {
+        "id": "marker-26",
+        "marker_number": 26,
+        "name": "Marker 26",
+        "description": "The platform was built near this group of sequoias so that",
+        "type": "trail_marker"
+      }
+    ]
+  },
+  "historical_context": {
+    "discovery": {
+      "year": 1852,
+      "discoverer": "Augustus T. Dowd",
+      "description": "Discovered while chasing a wounded grizzly bear"
+    },
+    "discovery_tree": {
+      "name": "Discovery Tree",
+      "felled": 1853,
+      "diameter_base": "25 feet",
+      "height": "280 feet",
+      "age": 1244
+    },
+    "state_park_established": 1931
+  },
+  "areas": [
+    {
+      "id": "north-grove",
+      "name": "North Grove",
+      "description": "The North Grove of Giant Sequoias at Calaveras Big Trees State Park, discovered in 1852.",
+      "trail_ids": [
+        "north-grove-trail"
+      ],
+      "established": 1931
+    }
+  ]
+}
