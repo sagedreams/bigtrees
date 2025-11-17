@@ -61,6 +61,12 @@ export default function RootLayout({
               >
                 Facilities
               </Link>
+              <Link
+                href="/map"
+                className="text-sm font-medium transition-colors hover:text-primary"
+              >
+                Map
+              </Link>
             </div>
           </div>
         </nav>
