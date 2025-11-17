@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { getTrailByName, getStopsByTrail } from "@/lib/data";
+import { getTrailByName, getStopsByTrail, getTrails } from "@/lib/data";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -16,6 +16,14 @@ import { MapPin, Clock, TrendingUp, AlertTriangle, Info } from "lucide-react";
 
 interface TrailPageProps {
   params: Promise<{ name: string }>;
+}
+
+// Generate static params for all trails at build time
+export async function generateStaticParams() {
+  const trails = await getTrails();
+  return trails.map((trail) => ({
+    name: encodeURIComponent(trail.name),
+  }));
 }
 
 export default async function TrailPage({ params }: TrailPageProps) {
@@ -311,4 +319,3 @@ export default async function TrailPage({ params }: TrailPageProps) {
     </div>
   );
 }
-

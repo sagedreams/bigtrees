@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: process.cwd(),
   },
+  // Enable static generation for better offline support
+  output: 'standalone',
 };
 
 const pwaConfig = withPWA({
@@ -17,6 +19,19 @@ const pwaConfig = withPWA({
   disable: process.env.NODE_ENV === "development",
   workboxOptions: {
     disableDevLogs: true,
+    // Cache all static pages and assets
+    runtimeCaching: [
+      {
+        urlPattern: /^https?.*/,
+        handler: "NetworkFirst",
+        options: {
+          cacheName: "offlineCache",
+          expiration: {
+            maxEntries: 200,
+          },
+        },
+      },
+    ],
   },
 });
 

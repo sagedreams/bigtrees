@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { getStopByNumber, getTrailByName } from "@/lib/data";
+import { getStopByNumber, getTrailByName, getStops } from "@/lib/data";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -16,6 +16,14 @@ import { ArrowLeft, MapPin } from "lucide-react";
 
 interface StopPageProps {
   params: Promise<{ number: string }>;
+}
+
+// Generate static params for all stops at build time
+export async function generateStaticParams() {
+  const stops = await getStops();
+  return stops.map((stop) => ({
+    number: stop.stop_number.toString(),
+  }));
 }
 
 export default async function StopPage({ params }: StopPageProps) {
@@ -323,4 +331,3 @@ export default async function StopPage({ params }: StopPageProps) {
     </div>
   );
 }
-
