@@ -1,0 +1,43 @@
+{
+  "name": "Calaveras Big Trees Trail Guide",
+  "short_name": "Big Trees Guide",
+  "description": "Interactive guide to the North Grove Trail at Calaveras Big Trees State Park",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#166534",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "education", "nature"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Trails",
+      "short_name": "Trails",
+      "description": "View all trails",
+      "url": "/trails",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Facilities",
+      "short_name": "Facilities",
+      "description": "View facilities",
+      "url": "/facilities",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
+
